@@ -33,6 +33,10 @@ Proficient in **C++**, **Python**, **JavaScript**, **Node.js**, **MongoDB**, and
 
 ---
 
+## 📈 GitHub Stats
+![Shubham's GitHub Stats](https://github-readme-stats.vercel.app/api?username=imshubhamvs&show_icons=true&theme=radical)
+![GitHub Streak](https://streak-stats.demolab.com/?user=imshubhamvs&theme=radical)
+
 
 ## 🏆 Achievements
 - 🥈 Runner-up in **Inspiron Hackathon, COEP Pune**
