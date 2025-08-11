@@ -33,6 +33,23 @@ Proficient in **C++**, **Python**, **JavaScript**, **Node.js**, **MongoDB**, and
 
 ---
 
+
+## 🏆 Achievements
+- 🥈 Runner-up in **Inspiron Hackathon, COEP Pune**
+- 🥉 3rd Runner-up in **Pradnya Coding Competition, PICT Pune**
+- ⭐ 5 Stars in C++ on HackerRank
+
+
+## 🛠 Tech Stack
+![C++](https://img.shields.io/badge/C++-00599C?logo=c%2B%2B&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+
+
 ## 📫 Connect with Me
 - **LinkedIn:** [linkedin.com/in/shubhamsawant3011](https://www.linkedin.com/in/shubhamsawant3011/)
 - **GitHub:** [github.com/imshubhamvs](https://github.com/imshubhamvs)
